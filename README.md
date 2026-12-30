@@ -1,17 +1,12 @@
-# rut_manager
+# RutManager
 
-A new Flutter project.
+Inicio de una app Flutter de inventario y punto de venta para microempresas chilenas.
 
-## Getting Started
+## Estado
 
-This project is a starting point for a Flutter application.
+Muy temprano. Hay tema visual, validadores, formatos y tablas locales de productos y categorías; la pantalla principal sigue siendo la de ejemplo de Flutter. Supabase no está configurado.
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter pub get
+flutter run
+```
